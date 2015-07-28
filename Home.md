@@ -19,9 +19,11 @@ gensim(トピックモデル)
 
   
 ## 成果物  
-任意のリポジトリのコミットコメントを取得する(txt←扱いにくい)  
-テキストから名詞のみを抽出する(しかし英語非対応)    
-## 関連研究(きちんと読み終えた論文)
+任意のリポジトリのコミットコメントを取得する(txt,1コミットコメントあたり1行)
+txtデータを1行＝1文章として読み込み、bowコーパス(.mm),単語表(.dict),LDAモデル(_lda.model),  
+トピック内の単語分布(_topic.txt),各文書のトピック分布(_lda.mm)  
+テキストから名詞のみを抽出する(英語非対応)...Mecab試用    
+## 関連研究
 ●[OneDrive](https://onedrive.live.com/redir?resid=c6b4783e4ca206bd!3264&authkey=!AAU2fJFVP-ORHdg&ithint=folder%2cpdf)  
 ●輪講資料  
 ・[Github上の活動履歴分析による開発者分類](http://prezi.com/1ilmclg8h9kg/?utm_campaign=share&utm_medium=copy)
