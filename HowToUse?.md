@@ -14,4 +14,7 @@ makecorpus.pyを使う
 ##コミットの振り分け
 `python script/make_topicDirectory.py path (pathは管理リポジトリのpath/CommitMassage_lda.mm)`を実行することで  
 コミット毎のトピック割当率に基づいてトピックごとにテキストを分ける  
-(保存先はCommitMessage_perTopic(時間なし:wordcloudで使用)CommitMessage_perTopic_Time(時間有り：EventDropsnに使用))  
+(保存先はCommitMessage_perTopic(時間なし:wordcloudで使用)CommitMessage_perTopic_Time(時間有り：EventDropsに使用))  
+
+##dragit
+git log --oneline --numstat --no-merges --reverse --date=short --pretty=format:"%cd" Rails.gitignore > ../../../fordragitdata/rails.txt
